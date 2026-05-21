@@ -10,7 +10,7 @@ from src.utils.plotting import make_matching_figures
 from .geometry import warp_kpts
 
 from kornia.geometry.subpix import dsnt
-from kornia.utils.grid import create_meshgrid
+from kornia.utils import create_meshgrid
 
 def static_vars(**kwargs):
     def decorate(func):
